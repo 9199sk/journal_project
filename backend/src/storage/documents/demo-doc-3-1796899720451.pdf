@@ -1,0 +1,38 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 659 >>
+stream
+BT /F1 14 Tf 50 740 Td ([DEMO] Academic Journal Research Document) Tj ET
+BT /F1 11 Tf 50 716 Td (Title: [DEMO] Digital Infrastructure and Citizen Service Modernization) Tj ET
+BT /F1 11 Tf 50 692 Td (Author(s): [DEMO] Prof. Marcus Reid) Tj ET
+BT /F1 11 Tf 50 668 Td (Category: E-Governance | Year: 2025) Tj ET
+BT /F1 11 Tf 50 644 Td (------------------------------------------------------------------------) Tj ET
+BT /F1 11 Tf 50 620 Td (Abstract: [DEMO] Explores how digital record systems and e-governance portals reduce processing delays an) Tj ET
+BT /F1 11 Tf 50 596 Td (This is a demonstration PDF generated for Version 1 MVP preview and download.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000950 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1020
+%%EOF
